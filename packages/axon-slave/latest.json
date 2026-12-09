@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.1.11",
-  "publishedAt": "2026-12-09T08:26:35Z",
+  "version": "0.1.12",
+  "publishedAt": "2026-12-09T09:03:56Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.1.11",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.1.11"
+    "tag": "axon-slave-v0.1.12",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.1.12"
   },
   "changelog": {
     "format": "markdown",
-    "content": "## Features\n\n- Add Super Gateway security statistics for visitor IPs, country or region,\n  HTTP requests, TCP connections, payload traffic and recent access. Aggregate\n  reports refresh every 15 seconds and retain up to 30 days of bounded data.\n- Add a persistent gateway-wide IP blacklist with expiry, notes and removal.\n  Updated ingress nodes reject blocked visitors and close existing matching\n  TCP connections. Coverage distinguishes confirmed, pending and legacy nodes.\n- Add local country database updates and explicit trusted reverse-proxy\n  networks for HTTP visitor attribution.\n- Add allow/deny firewall actions, arbitrary-port rules and persistent\n  first-match rule ordering across Master, Slave and Core.\n- Add automatically refreshed IPv4 GeoIP collections for mainland China and\n  other public addresses, selectable in ordinary firewall source rules.\n\n## Fixes\n\n- Keep fnOS gateway applications in the desktop frame and provide a movable,\n  collapsible return control for returning to Axon.\n- Preserve ordered firewall actions through publication, synchronization and\n  restart; report policy application errors instead of claiming success.\n\n## Compatibility\n\n- Deploy this release through System Update so its signed fleet task updates\n  Master/Core first, then every Slave/Core pair. Older ingress agents do not\n  implement gateway security reporting or IP blocking.\n- Firewall actions and arbitrary-port rules require upgraded Slave and Core\n  components. Offline nodes converge to the approved release on reconnect."
+    "content": "## Improvements\n\n- Show configured gateway entry addresses and explicit ports in security access\n  statistics, reusing the existing HTTP route and TCP mapping information.\n- Keep HTTP route paths visible alongside their entry address and display\n  HTTP/TCP protocol badges instead of repeating count descriptions per row.\n- Explain request and connection counting in the visit-column tooltip while\n  keeping wide tables scrollable within the page on small screens."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.1.11-linux-amd64.zip",
+      "name": "axon-slave-v0.1.12-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 3686610,
-      "sha256": "108ff2dc6312cf0638fa335587fbab3e82d6b41acc30d8952134c1be903d4287",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.11/axon-slave-v0.1.11-linux-amd64.zip"
+      "size": 3686775,
+      "sha256": "c8d8ef9b11a90f6b649aa1e8e606c02d92b123ed4deaa41813092aa89e1c5573",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.1.11-linux-arm64.zip",
+      "name": "axon-slave-v0.1.12-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 3338934,
-      "sha256": "383d083c8fed2c137593c421e8b481be0cc63ef62b752ad5f4271014f6f4d37a",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.11/axon-slave-v0.1.11-linux-arm64.zip"
+      "size": 3338393,
+      "sha256": "5e7809a77b6b70245398f519876a990a4b1e9060fd6e5badd827f2f80ef344f0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.1.11-macos-amd64.zip",
+      "name": "axon-slave-v0.1.12-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 3326893,
-      "sha256": "13448eaf8b1722312a69c3023e5842c0f3484b0d8951f7c34d8712368f1f9222",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.11/axon-slave-v0.1.11-macos-amd64.zip"
+      "size": 3326814,
+      "sha256": "e1ff24f2169769bc600d8d72f9e48d508f9796b44685ec466d940a2dcb9cd595",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.1.11-macos-arm64.zip",
+      "name": "axon-slave-v0.1.12-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 3085566,
-      "sha256": "2b4abf0e474c92c673f4cfa4fb68c3bbb4b48621e96524748bb23363dc2a3741",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.11/axon-slave-v0.1.11-macos-arm64.zip"
+      "size": 3084867,
+      "sha256": "2de4f7aaa73dc51f8339c47cd0be7650f15de2b308d2cea9c8abf2287ebaff0e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-macos-arm64.zip"
     }
   ]
 }

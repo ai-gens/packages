@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.1.12",
+  "publishedAt": "2026-12-09T09:03:56Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.1.12",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.1.12"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "## Improvements\n\n- Show configured gateway entry addresses and explicit ports in security access\n  statistics, reusing the existing HTTP route and TCP mapping information.\n- Keep HTTP route paths visible alongside their entry address and display\n  HTTP/TCP protocol badges instead of repeating count descriptions per row.\n- Explain request and connection counting in the visit-column tooltip while\n  keeping wide tables scrollable within the page on small screens."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.1.12-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 3686775,
+      "sha256": "c8d8ef9b11a90f6b649aa1e8e606c02d92b123ed4deaa41813092aa89e1c5573",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.1.12-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 3338393,
+      "sha256": "5e7809a77b6b70245398f519876a990a4b1e9060fd6e5badd827f2f80ef344f0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.1.12-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 3326814,
+      "sha256": "e1ff24f2169769bc600d8d72f9e48d508f9796b44685ec466d940a2dcb9cd595",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.1.12-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 3084867,
+      "sha256": "2de4f7aaa73dc51f8339c47cd0be7650f15de2b308d2cea9c8abf2287ebaff0e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.12/axon-slave-v0.1.12-macos-arm64.zip"
+    }
+  ]
+}
