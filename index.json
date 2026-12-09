@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-14T03:15:06.000Z",
+  "generatedAt": "2026-12-09T08:26:35.000Z",
   "packages": [
     {
       "id": "axon-master",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "latest": "packages/axon-master/latest.json"
     },
     {
