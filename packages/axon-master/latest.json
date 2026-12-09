@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.1.11",
-  "publishedAt": "2026-12-09T08:26:35Z",
+  "version": "0.1.12",
+  "publishedAt": "2026-12-09T09:03:56Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.1.11",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.1.11"
+    "tag": "axon-master-v0.1.12",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.1.12"
   },
   "changelog": {
     "format": "markdown",
-    "content": "## Features\n\n- Add Super Gateway security statistics for visitor IPs, country or region,\n  HTTP requests, TCP connections, payload traffic and recent access. Aggregate\n  reports refresh every 15 seconds and retain up to 30 days of bounded data.\n- Add a persistent gateway-wide IP blacklist with expiry, notes and removal.\n  Updated ingress nodes reject blocked visitors and close existing matching\n  TCP connections. Coverage distinguishes confirmed, pending and legacy nodes.\n- Add local country database updates and explicit trusted reverse-proxy\n  networks for HTTP visitor attribution.\n- Add allow/deny firewall actions, arbitrary-port rules and persistent\n  first-match rule ordering across Master, Slave and Core.\n- Add automatically refreshed IPv4 GeoIP collections for mainland China and\n  other public addresses, selectable in ordinary firewall source rules.\n\n## Fixes\n\n- Keep fnOS gateway applications in the desktop frame and provide a movable,\n  collapsible return control for returning to Axon.\n- Preserve ordered firewall actions through publication, synchronization and\n  restart; report policy application errors instead of claiming success.\n\n## Compatibility\n\n- Deploy this release through System Update so its signed fleet task updates\n  Master/Core first, then every Slave/Core pair. Older ingress agents do not\n  implement gateway security reporting or IP blocking.\n- Firewall actions and arbitrary-port rules require upgraded Slave and Core\n  components. Offline nodes converge to the approved release on reconnect."
+    "content": "## Improvements\n\n- Show configured gateway entry addresses and explicit ports in security access\n  statistics, reusing the existing HTTP route and TCP mapping information.\n- Keep HTTP route paths visible alongside their entry address and display\n  HTTP/TCP protocol badges instead of repeating count descriptions per row.\n- Explain request and connection counting in the visit-column tooltip while\n  keeping wide tables scrollable within the page on small screens."
   },
   "assets": [
     {
-      "name": "axon-master-v0.1.11-linux-amd64.zip",
+      "name": "axon-master-v0.1.12-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 11244762,
-      "sha256": "30484d0df92d3e2f7a79baae809f466f1c8c51ce92a8d44818cedb15d2490557",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.11/axon-master-v0.1.11-linux-amd64.zip"
+      "size": 11246946,
+      "sha256": "1a4fab51123d523dfcdeb01fc72cf850e051b710b68029c512a33b51cf44361e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.1.11-linux-arm64.zip",
+      "name": "axon-master-v0.1.12-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 10411206,
-      "sha256": "8793040ce85d3be4d0934e68abae15ea5645d042245b952d6923a5f8199c6ca7",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.11/axon-master-v0.1.11-linux-arm64.zip"
+      "size": 10410234,
+      "sha256": "d84ca5d8c7db4078ef59bb0b162e6434e2c4fa0e0860955e6278675c8f259f04",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.1.11-macos-amd64.zip",
+      "name": "axon-master-v0.1.12-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 10639185,
-      "sha256": "e05d0ebedf88faca519c8ea8f9e4a9f36cd78da66948765010bf17fc6344e368",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.11/axon-master-v0.1.11-macos-amd64.zip"
+      "size": 10639103,
+      "sha256": "6fe3b8464c4c78d3285712e778fe8cabd18fc536851ec67b2a80cd34455a6424",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.1.11-macos-arm64.zip",
+      "name": "axon-master-v0.1.12-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 9950086,
-      "sha256": "f5ceb35eda1f4116f50374df3b2d9f9c86833f379cfe6d662a0868d36be1ef3d",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.11/axon-master-v0.1.11-macos-arm64.zip"
+      "size": 9949454,
+      "sha256": "c370c01e281702342b9def3680ef68c85785722913a5e5b4c0905afa6301ef09",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-macos-arm64.zip"
     }
   ]
 }

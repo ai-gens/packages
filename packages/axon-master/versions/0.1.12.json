@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.1.12",
+  "publishedAt": "2026-12-09T09:03:56Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.1.12",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.1.12"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "## Improvements\n\n- Show configured gateway entry addresses and explicit ports in security access\n  statistics, reusing the existing HTTP route and TCP mapping information.\n- Keep HTTP route paths visible alongside their entry address and display\n  HTTP/TCP protocol badges instead of repeating count descriptions per row.\n- Explain request and connection counting in the visit-column tooltip while\n  keeping wide tables scrollable within the page on small screens."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.1.12-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11246946,
+      "sha256": "1a4fab51123d523dfcdeb01fc72cf850e051b710b68029c512a33b51cf44361e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.1.12-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10410234,
+      "sha256": "d84ca5d8c7db4078ef59bb0b162e6434e2c4fa0e0860955e6278675c8f259f04",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.1.12-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10639103,
+      "sha256": "6fe3b8464c4c78d3285712e778fe8cabd18fc536851ec67b2a80cd34455a6424",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.1.12-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 9949454,
+      "sha256": "c370c01e281702342b9def3680ef68c85785722913a5e5b4c0905afa6301ef09",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.1.12/axon-master-v0.1.12-macos-arm64.zip"
+    }
+  ]
+}
