@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.1.14",
-  "publishedAt": "2026-12-10T05:47:59Z",
+  "version": "0.2.0",
+  "publishedAt": "2026-12-10T11:36:51Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.1.14",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.1.14"
+    "tag": "axon-slave-v0.2.0",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.0"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Display initial node-public-IP and SSH allow rules at the bottom of each ordinary firewall list.\n- Support editing, reordering and deleting initial rules, with explicit risk acknowledgment before deletion.\n- Persist deletions across restarts, address collection refreshes and node reconnects without recreating rules.\n- Preserve draft/publication separation and adapt existing published policies without leaking draft edits.\n- Apply the displayed first-match order in Core and atomically retire the former global exceptions.\n- Preserve deny-only fallback behavior and upgrade Master, Slave and Core together through System Update."
+    "content": "- Replace node groups and firewall templates with directly associated security groups and tagged nodes.\n- Include Master as a built-in node with the same application and security management model.\n- Combine security groups in node order with an explicit allow/deny fallback, effective-rule preview and confirmation before applying shared changes.\n- Publish immutable application releases and deploy pinned binaries, configuration, commands and ports directly to selected nodes.\n- Track each instance independently, retain offline desired state, support version changes and rollback, and preserve working data when stopping or removing instances.\n- Bind binary transfers to exact releases, verify downloaded bytes and reject obsolete transfer results.\n- Resolve gateway application targets from the release deployed on the selected node; reserve System Services for Core components.\n- Preserve effective policies and existing local services in a one-time data conversion with a private database recovery backup.\n- Remove the old node-group and standalone Master-firewall APIs, screens and application-control protocol. Upgrade Master, Slave and Core together through the signed fleet updater."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.1.14-linux-amd64.zip",
+      "name": "axon-slave-v0.2.0-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5061642,
-      "sha256": "590f7c846664dda10e031c9ade5784e427bdd8964f7642c9f7bbac1912fb4c3f",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.14/axon-slave-v0.1.14-linux-amd64.zip"
+      "size": 5016810,
+      "sha256": "c3bd3b0ce5d47a49acafeae633bde5ddfd728c271d03dc9cafc9e4a7cd2e8b72",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.0/axon-slave-v0.2.0-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.1.14-linux-arm64.zip",
+      "name": "axon-slave-v0.2.0-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4606744,
-      "sha256": "dfa16e589262109ea88d2e2fe3dccf6be8aef7553c7057074944e27e762d1674",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.14/axon-slave-v0.1.14-linux-arm64.zip"
+      "size": 4572581,
+      "sha256": "937ce9838f6d0c16b9248874125b6538bbc4f2e0728504803e4ad8d17351259e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.0/axon-slave-v0.2.0-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.1.14-macos-amd64.zip",
+      "name": "axon-slave-v0.2.0-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4637976,
-      "sha256": "2d1e1f22bd18af7eafa85d9723b841ee71d002673e9f54a5a052dcc7148153e1",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.14/axon-slave-v0.1.14-macos-amd64.zip"
+      "size": 4594698,
+      "sha256": "01ad88b84bfe0997a97d51a068003ab95ef81f2ea54ccfb010891ef06d8e355e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.0/axon-slave-v0.2.0-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.1.14-macos-arm64.zip",
+      "name": "axon-slave-v0.2.0-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4314517,
-      "sha256": "f9247983687ff36fd60f837830f1b0eb7bd0dbfa316de05c463238ebd87bf655",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.1.14/axon-slave-v0.1.14-macos-arm64.zip"
+      "size": 4281047,
+      "sha256": "4e04d940fca5845b4e654e45af0466fa352820493dc5be4b2cd6f89c28b9d9fc",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.0/axon-slave-v0.2.0-macos-arm64.zip"
     }
   ]
 }
