@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.0",
+  "publishedAt": "2026-12-10T11:36:51Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.0",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.0"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Replace node groups and firewall templates with directly associated security groups and tagged nodes.\n- Include Master as a built-in node with the same application and security management model.\n- Combine security groups in node order with an explicit allow/deny fallback, effective-rule preview and confirmation before applying shared changes.\n- Publish immutable application releases and deploy pinned binaries, configuration, commands and ports directly to selected nodes.\n- Track each instance independently, retain offline desired state, support version changes and rollback, and preserve working data when stopping or removing instances.\n- Bind binary transfers to exact releases, verify downloaded bytes and reject obsolete transfer results.\n- Resolve gateway application targets from the release deployed on the selected node; reserve System Services for Core components.\n- Preserve effective policies and existing local services in a one-time data conversion with a private database recovery backup.\n- Remove the old node-group and standalone Master-firewall APIs, screens and application-control protocol. Upgrade Master, Slave and Core together through the signed fleet updater."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.0-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11353058,
+      "sha256": "96a1decbb7674661501fc83fe9766d7054c9e46c4fb019d74eec045b690e4df7",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.0/axon-master-v0.2.0-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.0-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10521465,
+      "sha256": "0c52bfdaf5bb473d5f17cd013d21a215472d8eccbc3d43209cf06845971223a6",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.0/axon-master-v0.2.0-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.0-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10735402,
+      "sha256": "4597e737aea020d88df9e2e66b0adf38768170f0b06fc3e2e345f69da4b73186",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.0/axon-master-v0.2.0-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.0-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 10048397,
+      "sha256": "4f2da6d8d967d4111cb8fb9404f3b552266d64994c9013f2c371f786a5c6c495",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.0/axon-master-v0.2.0-macos-arm64.zip"
+    }
+  ]
+}
