@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.1",
-  "publishedAt": "2026-12-10T16:15:11Z",
+  "version": "0.2.2",
+  "publishedAt": "2026-12-11T02:14:04Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.1",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.1"
+    "tag": "axon-slave-v0.2.2",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.2"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Restore application list and creation requests to the management API, including fnOS entries.\n- Limit each node to one optional security group and replace existing associations when selecting another group.\n- Preserve applied rules and their order when consolidating existing multiple bindings, retaining original drafts.\n- Add application API regressions to CI and verify list, creation, deployment and security association flows in a browser."
+    "content": "- Consolidate Master Core management and application deployments in the node instance view, removing the standalone Services page.\n- Preserve privileged Core lifecycle, log and uninstall credentials while sharing the existing installation wizard.\n- Replace source filters with Application Library and Application Store tabs.\n- Keep every configured application in the library; create separate configured drafts from exact store package releases.\n- Retain explicit publishing before deployment and support direct links to node instances."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.1-linux-amd64.zip",
+      "name": "axon-slave-v0.2.2-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5016848,
-      "sha256": "dd81ed800dbffe646c2f695acd729df1e187d43c46d2e5018617b4226a9475a3",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.1/axon-slave-v0.2.1-linux-amd64.zip"
+      "size": 5016953,
+      "sha256": "3f8420971b62afe1999722204aad09f3842e6eb2d8fe7d8b9cf239f91ee2a710",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.2/axon-slave-v0.2.2-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.1-linux-arm64.zip",
+      "name": "axon-slave-v0.2.2-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4574946,
-      "sha256": "82b004f58ff278a62fd1bc43094fe41eb884facfe66383da23a3f29776ac23a4",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.1/axon-slave-v0.2.1-linux-arm64.zip"
+      "size": 4574001,
+      "sha256": "0cfb18711cff69c02f63816731ef16ee7333d566777f7d44f7c73819eb680563",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.2/axon-slave-v0.2.2-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.1-macos-amd64.zip",
+      "name": "axon-slave-v0.2.2-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4594783,
-      "sha256": "b81011c6dcbc7ff58b83058325a8845a596a3c2706e0db89db656da4eb812b3b",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.1/axon-slave-v0.2.1-macos-amd64.zip"
+      "size": 4595979,
+      "sha256": "218eea9e2bf11a6e147ac391d6aa13c50abeca11ff93b1271fb44ad6dec59a0e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.2/axon-slave-v0.2.2-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.1-macos-arm64.zip",
+      "name": "axon-slave-v0.2.2-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4280458,
-      "sha256": "ea86b5a8c77c8589f991d500cafcbf8f7f2039bf50bfe783859c6a318cc8790f",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.1/axon-slave-v0.2.1-macos-arm64.zip"
+      "size": 4280925,
+      "sha256": "4670696ead5b7b68fd96e012a68adbf6cd977edad1d713363c50674b1d9bb9cc",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.2/axon-slave-v0.2.2-macos-arm64.zip"
     }
   ]
 }
