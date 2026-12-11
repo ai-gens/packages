@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.2",
+  "publishedAt": "2026-12-11T02:14:04Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.2",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.2"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Consolidate Master Core management and application deployments in the node instance view, removing the standalone Services page.\n- Preserve privileged Core lifecycle, log and uninstall credentials while sharing the existing installation wizard.\n- Replace source filters with Application Library and Application Store tabs.\n- Keep every configured application in the library; create separate configured drafts from exact store package releases.\n- Retain explicit publishing before deployment and support direct links to node instances."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.2-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11353746,
+      "sha256": "9e04f5477d4d215da935a90529a15a3ec43cecdef36a47ff96eafa28a03f58fe",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.2/axon-master-v0.2.2-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.2-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10515044,
+      "sha256": "25216000668a9e3842d7cc6f96f0652f70f7d11d5be4a0cafae0951d9d6edfe0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.2/axon-master-v0.2.2-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.2-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10736139,
+      "sha256": "954d0053708a5c4f209bcfbf362bf209622b6ace3132ca85f6bea06882c1071f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.2/axon-master-v0.2.2-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.2-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 10043517,
+      "sha256": "c5c8ebc8cb29c141609322b83ae15d4247584d8b5bbb37a22b6cd33c4bee385e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.2/axon-master-v0.2.2-macos-arm64.zip"
+    }
+  ]
+}
