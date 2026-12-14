@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.4",
+  "publishedAt": "2026-12-14T06:08:38Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.4",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.4"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Add a built-in private IPv4 collection for the three RFC 1918 networks. New security groups include an editable allow rule for all protocols and ports. Existing groups keep their current rules.\n- Remove the standalone Master logs page. View Master host logs in node management."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.4-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11308420,
+      "sha256": "519f3e06243484125c4049b25c44ba095b7a107a65a084555572f80ba6bda043",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.4/axon-master-v0.2.4-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.4-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10473706,
+      "sha256": "2c10eb0481e2610da2466dbadd2e8cd9cce7d76c08f5ad3f811d076a049d400b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.4/axon-master-v0.2.4-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.4-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10689297,
+      "sha256": "4e1625ea6985587dfe6397d44b08450c174dd54fa2f55ca6aeaf8cb67e6b0e30",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.4/axon-master-v0.2.4-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.4-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 9998172,
+      "sha256": "b685956f07f0c9f7e6adf65149a855578c5b4772a7e00fb67e5ec2484ae0e7f6",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.4/axon-master-v0.2.4-macos-arm64.zip"
+    }
+  ]
+}
