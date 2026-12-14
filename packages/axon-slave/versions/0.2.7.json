@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.7",
+  "publishedAt": "2026-12-14T10:15:19Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.7",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.7"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Separate control, SSH and DNS traffic from bulk transfers on direct UoT paths. Upgraded peers open up to three independent WireGuard sessions on the existing TCP port. Older peers and failed auxiliary paths use the primary connection.\n- Adapt new IPv4 TCP connections to the measured Linux UoT segment budget. The configured TUN MTU and UDP sizes stay unchanged.\n- Upgrade Master and all Slaves for full isolation. Cross-node forwarding can pause briefly during restarts."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.7-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5026459,
+      "sha256": "2a87d39a3845d664709ce7ca14dc94458dfa67485c08ba6e529929d06baf352d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.7/axon-slave-v0.2.7-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.7-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4589226,
+      "sha256": "51d940d38fa69bd5123c00a0069b6581f77fb3b70ae05907d58976bf4f1b2263",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.7/axon-slave-v0.2.7-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.7-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4604105,
+      "sha256": "06aff12ec0823ddb57cd1b7ffe3fc794b730499b1648f42192ed25639a7b9133",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.7/axon-slave-v0.2.7-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.7-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4292409,
+      "sha256": "30c449dc12053186c761efc5e491f171d313eeaed2e4bf4e3200f10bcd0ac455",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.7/axon-slave-v0.2.7-macos-arm64.zip"
+    }
+  ]
+}
