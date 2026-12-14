@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.3",
+  "publishedAt": "2026-12-14T04:19:11Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.3",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.3"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Manage Master and Slave applications through pinned deployment instances. Keep existing data directories and remove the duplicate host service registry.\n- Give each node one optional security group. Bound groups deny unmatched traffic after gateway exceptions. Upgrades detach disabled policies and preserve previous allow defaults as editable rules.\n- Keep library drafts separate from published releases and attach gateways to deployed instances.\n- Support administrator terminals on Master and Slaves, optional system login accounts per node, and WebSocket upgrades through HTTP gateways."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.3-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11308200,
+      "sha256": "d9e442dcd113ea6405419b641f8763a7b503206d69c18ce8d393a791fafcdf82",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.3/axon-master-v0.2.3-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.3-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10475528,
+      "sha256": "277a84b4d76060813818fc65e26d3481a81bcd76dc00c5112879e128ea06ffef",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.3/axon-master-v0.2.3-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.3-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10692314,
+      "sha256": "e851a2b2ad4c3273d4465e0339626bc224d82cb533f728e1f592872f4c17888f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.3/axon-master-v0.2.3-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.3-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 9998548,
+      "sha256": "ade4da8c1af40e1c2f413e5601a1b36377312ea80ee39697de3d4dbab0570058",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.3/axon-master-v0.2.3-macos-arm64.zip"
+    }
+  ]
+}
