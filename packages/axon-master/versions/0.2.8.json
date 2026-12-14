@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.8",
+  "publishedAt": "2026-12-14T15:33:09Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.8",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.8"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Give each public TCP mapping connection an independent encrypted data stream on eligible direct UoT links. This avoids nested TCP retransmissions for large downloads and keeps the existing mesh port.\n- Retain WireGuard authorization, visitor IPs, blocking, traffic counters and PROXY headers. Fall back to the ordinary relay only before the new stream is committed.\n- Update Master and the ingress nodes together through System Update. Active forwarding can pause while services restart."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.8-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 11457316,
+      "sha256": "d085601233bc0b5aa9282406ea1b2f66145b764d657cb9c2ae74371552f17caf",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.8/axon-master-v0.2.8-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.8-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 10609980,
+      "sha256": "a710b2267866bab16813f0a4739e0d465aef42b6dde3cbd6da9347aa933f439f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.8/axon-master-v0.2.8-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.8-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 10836725,
+      "sha256": "76824d52bd13e713974134a6a8e9d10b266a73dca226bd999a56d60de87ebfae",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.8/axon-master-v0.2.8-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.8-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 10135227,
+      "sha256": "8a13ef763a9b4ac6e08576c869148daa631578ab017eb78ca3299c37030716ad",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.8/axon-master-v0.2.8-macos-arm64.zip"
+    }
+  ]
+}
