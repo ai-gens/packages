@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.13",
-  "publishedAt": "2026-12-15T11:36:26Z",
+  "version": "0.2.14",
+  "publishedAt": "2026-12-15T15:07:25Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.13",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.13"
+    "tag": "axon-slave-v0.2.14",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.14"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Pick an online node's public IPv4 address or enter a custom address when managing DNS records and gateway hostnames.\n- Use a fixed address for gateway hosts without an active HTTPS forward. Eligible records can track node IP changes. Changing a hostname retains the target and TTL."
+    "content": "- Select Gateway HTTPS, Gateway HTTP or the Axon console as TCP targets. Bind the console to an exact HTTPS name with native session, terminal and application path support.\n- Recognize active HTTPS forwards to local Master interface addresses and preserve the original client on relayed connections.\n- Support HTTP/2 connection reuse across enabled hosts on the same certificate while enforcing each host's own policy."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.13-linux-amd64.zip",
+      "name": "axon-slave-v0.2.14-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5193200,
-      "sha256": "c5b13ea821be49d0b25d1fbd65daf1ae1c20a6059b825cf8e794728ad409dcc6",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-linux-amd64.zip"
+      "size": 5193119,
+      "sha256": "f8f89e66fd04c9639136968a3496c280220277ede5b97030e3e873f2bb6fe74b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.14/axon-slave-v0.2.14-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.13-linux-arm64.zip",
+      "name": "axon-slave-v0.2.14-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4746485,
-      "sha256": "a0ca37de178c7a9d9b8cc6ebb1d52cd39c93b2b62d5bb8e7dec532b321c0529f",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-linux-arm64.zip"
+      "size": 4747635,
+      "sha256": "43c9cb849bf17cd250a621f925df87e0cf1d524f0f329da74982881afb8c3e73",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.14/axon-slave-v0.2.14-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.13-macos-amd64.zip",
+      "name": "axon-slave-v0.2.14-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4755681,
-      "sha256": "d33261f6001185b7d4d7965724536d8789af965ff71185e2f270b44afd44304e",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-macos-amd64.zip"
+      "size": 4756770,
+      "sha256": "972834114f13e83a470b6e11c8f3830773c5f1f7e512fc9d4fa8dde4afe89f57",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.14/axon-slave-v0.2.14-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.13-macos-arm64.zip",
+      "name": "axon-slave-v0.2.14-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4442107,
-      "sha256": "737ef63f9690c73c01207d2732ed8bc906ce027dd03e7bad5350f4c73be9165a",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-macos-arm64.zip"
+      "size": 4440869,
+      "sha256": "36bb5c4fdbe411cf0142381240f089fc377b4f637a112964a0458e0849cd673e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.14/axon-slave-v0.2.14-macos-arm64.zip"
     }
   ]
 }
