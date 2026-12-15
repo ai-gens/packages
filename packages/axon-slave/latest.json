@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.8",
-  "publishedAt": "2026-12-14T15:33:09Z",
+  "version": "0.2.9",
+  "publishedAt": "2026-12-15T03:23:32Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.8",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.8"
+    "tag": "axon-slave-v0.2.9",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.9"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Give each public TCP mapping connection an independent encrypted data stream on eligible direct UoT links. This avoids nested TCP retransmissions for large downloads and keeps the existing mesh port.\n- Retain WireGuard authorization, visitor IPs, blocking, traffic counters and PROXY headers. Fall back to the ordinary relay only before the new stream is committed.\n- Update Master and the ingress nodes together through System Update. Active forwarding can pause while services restart."
+    "content": "- Remove automatic TCP gateway firewall exceptions. Bound security groups deny unmatched ingress on forwarded ports. Review existing rules before upgrading Master and enrolled nodes together.\n- Offer a checked action to add an ordinary TCP allow rule after explicit confirmation of sources and affected nodes. Preserve existing rule order and pending drafts.\n- Support multiple IPv4 collections, addresses and CIDRs per security group rule, including mainland China and private networks together."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.8-linux-amd64.zip",
+      "name": "axon-slave-v0.2.9-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5174578,
-      "sha256": "444d73ffb5110b3e42608ebe5cc2e115cbd7e70c558236cd22b2f11ef005cf65",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.8/axon-slave-v0.2.8-linux-amd64.zip"
+      "size": 5143947,
+      "sha256": "7837e5a2aefe6c2dff5175cb2e9c27228db3fc61ee4ade8e7728ea51d2c30904",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.9/axon-slave-v0.2.9-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.8-linux-arm64.zip",
+      "name": "axon-slave-v0.2.9-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4722217,
-      "sha256": "b0e552736c00b020490434ec3399522c0034b36bfcedc34fb9135d63cacf1def",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.8/axon-slave-v0.2.8-linux-arm64.zip"
+      "size": 4699782,
+      "sha256": "1f15fb45e69777bd78814f21dbe8d94e5e2902ae24576e8faba81179c6e61bbe",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.9/axon-slave-v0.2.9-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.8-macos-amd64.zip",
+      "name": "axon-slave-v0.2.9-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4747359,
-      "sha256": "e4f23965bf85a03994cb6554d36ec0925d4df52d31658c912511af9481100eea",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.8/axon-slave-v0.2.8-macos-amd64.zip"
+      "size": 4714093,
+      "sha256": "a0960072b9681813e3df82321f20c160b2220f335203e744781161fb2628bd67",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.9/axon-slave-v0.2.9-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.8-macos-arm64.zip",
+      "name": "axon-slave-v0.2.9-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4422653,
-      "sha256": "15f4793f4eaf7b438bd6dfd2acd2db63301585b5602b6d663b7e25c73d5fed5d",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.8/axon-slave-v0.2.8-macos-arm64.zip"
+      "size": 4395433,
+      "sha256": "cf05bd03de0fe074e7e13f9bab1ffac892bf16a91c61604b87bf3539ae5f26dc",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.9/axon-slave-v0.2.9-macos-arm64.zip"
     }
   ]
 }
