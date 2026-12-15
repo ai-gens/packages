@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.12",
-  "publishedAt": "2026-12-15T11:00:53Z",
+  "version": "0.2.13",
+  "publishedAt": "2026-12-15T11:36:26Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.12",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.12"
+    "tag": "axon-slave-v0.2.13",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.13"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Configure path access, HTTPS hostnames, certificate selection and upstream options in the HTTP gateway editor. Existing gateway paths stay enabled.\n- Manage IPv4 DNS records for public ingress nodes or custom addresses. Edit, pause and remove records with ownership checks and explicit confirmation for remote changes.\n- Add DNS provider connection tests, compact hostname rows and separate controls for externally managed names. Keep at least one entry per gateway.\n- Upgrade through System Update. Back up the Master database and private gateway directory together before migration."
+    "content": "- Pick an online node's public IPv4 address or enter a custom address when managing DNS records and gateway hostnames.\n- Use a fixed address for gateway hosts without an active HTTPS forward. Eligible records can track node IP changes. Changing a hostname retains the target and TTL."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.12-linux-amd64.zip",
+      "name": "axon-slave-v0.2.13-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5193004,
-      "sha256": "a9c42306d63d3010328c8b26d8aef4a4a0a581b5d114a849ad1c49db8f92ad18",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.12/axon-slave-v0.2.12-linux-amd64.zip"
+      "size": 5193200,
+      "sha256": "c5b13ea821be49d0b25d1fbd65daf1ae1c20a6059b825cf8e794728ad409dcc6",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.12-linux-arm64.zip",
+      "name": "axon-slave-v0.2.13-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4744551,
-      "sha256": "701dc38303b84492ac140e2442322bf53891e86d440b8acfccb1069fcad55c15",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.12/axon-slave-v0.2.12-linux-arm64.zip"
+      "size": 4746485,
+      "sha256": "a0ca37de178c7a9d9b8cc6ebb1d52cd39c93b2b62d5bb8e7dec532b321c0529f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.12-macos-amd64.zip",
+      "name": "axon-slave-v0.2.13-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4754755,
-      "sha256": "295bbf900217dbdc9cbf540687530fabf09e5985c0c11d56dd77f3e020d7c052",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.12/axon-slave-v0.2.12-macos-amd64.zip"
+      "size": 4755681,
+      "sha256": "d33261f6001185b7d4d7965724536d8789af965ff71185e2f270b44afd44304e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.12-macos-arm64.zip",
+      "name": "axon-slave-v0.2.13-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4440743,
-      "sha256": "698f167256aaa38b47e1cb778c2aec6ffb82519429ad91dab9dc886e4a101820",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.12/axon-slave-v0.2.12-macos-arm64.zip"
+      "size": 4442107,
+      "sha256": "737ef63f9690c73c01207d2732ed8bc906ce027dd03e7bad5350f4c73be9165a",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.13/axon-slave-v0.2.13-macos-arm64.zip"
     }
   ]
 }
