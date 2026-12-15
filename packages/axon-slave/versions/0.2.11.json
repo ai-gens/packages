@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.11",
+  "publishedAt": "2026-12-15T09:09:04Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.11",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.11"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Manage reusable certificates and exact or single-label wildcard HTTPS bindings independently. Existing bindings retain their certificate files. Exact routes take priority.\n- Add DNS-01 issuance and renewal through Alibaba Cloud DNS, Cloudflare and Tencent Cloud DNSPod. Wildcard orders can also cover the base name.\n- Preserve existing TXT records and disabled records. Journal temporary changes and recover unfinished DNS cleanup after a restart. On AliDNS, temporarily pause only enabled non-TXT records at the exact validation name.\n- Upgrade through System Update. Back up the Master database and private gateway directory together before migration."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.11-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5193516,
+      "sha256": "be717554f5298edd0bc87d7c1df497ac6dd1d5527e8f7109661c470b1dea19f3",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.11/axon-slave-v0.2.11-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.11-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4744412,
+      "sha256": "964ac096828c7c60e1597b220b1d535cca09fdc589b7af3f7f131dbf2efa7b38",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.11/axon-slave-v0.2.11-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.11-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4756523,
+      "sha256": "e9e175c4b63741a86ffc931b47c0732ce5095ba10869790cabf2cf8a04284f31",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.11/axon-slave-v0.2.11-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.11-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4437376,
+      "sha256": "1b2758492d2ecc075d3c57b488a31c3ee56ae37f48ffdbe5d1364602f86a04de",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.11/axon-slave-v0.2.11-macos-arm64.zip"
+    }
+  ]
+}
