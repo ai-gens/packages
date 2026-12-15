@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.13",
+  "publishedAt": "2026-12-15T11:36:26Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.13",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.13"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Pick an online node's public IPv4 address or enter a custom address when managing DNS records and gateway hostnames.\n- Use a fixed address for gateway hosts without an active HTTPS forward. Eligible records can track node IP changes. Changing a hostname retains the target and TTL."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.13-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 14806835,
+      "sha256": "68259b91321c4d11d3dc32a31b7b0d3232fd91b568649856f68bc8457715369d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.13/axon-master-v0.2.13-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.13-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 13754396,
+      "sha256": "e28881d0641364d2fec92cc72dcbea2ade832aa16afb8895201f5b80d3e3b289",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.13/axon-master-v0.2.13-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.13-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 14066895,
+      "sha256": "39f20251644a74e1a7665f46d2af14287597bba945cb7574f4904d17ebdc9a7f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.13/axon-master-v0.2.13-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.13-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 13163635,
+      "sha256": "a7439df2e703c8698d46175ec340e3b1f9a1228dc5d30a834452424dcb2edd85",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.13/axon-master-v0.2.13-macos-arm64.zip"
+    }
+  ]
+}
