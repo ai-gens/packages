@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.10",
-  "publishedAt": "2026-12-15T08:22:34Z",
+  "version": "0.2.11",
+  "publishedAt": "2026-12-15T09:09:04Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.10",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.10"
+    "tag": "axon-master-v0.2.11",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.11"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Share the gateway data plane between Master and Slave. Use Pingora for HTTP upstream pooling and TCP ingress while preserving NodeRelay authorization and UoT streams.\n- Bind exact HTTPS domains to HTTP gateways with imported PEM certificates or Let's Encrypt HTTP-01 issuance and automatic renewal. Master listens on 9443 only for configured domains and on 9080 only for ACME challenges. Configure public forwarding and security groups explicitly.\n- Keep existing subdirectory and fnOS entry points, WebSocket upgrades and gateway access accounting. Node restarts may interrupt active connections during the managed update.\n- Sort management tables and order gateway access records before pagination."
+    "content": "- Manage reusable certificates and exact or single-label wildcard HTTPS bindings independently. Existing bindings retain their certificate files. Exact routes take priority.\n- Add DNS-01 issuance and renewal through Alibaba Cloud DNS, Cloudflare and Tencent Cloud DNSPod. Wildcard orders can also cover the base name.\n- Preserve existing TXT records and disabled records. Journal temporary changes and recover unfinished DNS cleanup after a restart. On AliDNS, temporarily pause only enabled non-TXT records at the exact validation name.\n- Upgrade through System Update. Back up the Master database and private gateway directory together before migration."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.10-linux-amd64.zip",
+      "name": "axon-master-v0.2.11-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 14237708,
-      "sha256": "945c3e09b7bdd888e19a0cdd91b5fa7973cb71a15a9520b4eecdf71fc5389d31",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.10/axon-master-v0.2.10-linux-amd64.zip"
+      "size": 14383258,
+      "sha256": "b8c0ae2ef307a0fe17cd99d86717f9aaa5b1eccdce73d09327bd6019fc07aad1",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.11/axon-master-v0.2.11-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.10-linux-arm64.zip",
+      "name": "axon-master-v0.2.11-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13231556,
-      "sha256": "88fb2ce6463c58d8f0147125d6d7c6d7b9c110452213114d73540e13daf402cd",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.10/axon-master-v0.2.10-linux-arm64.zip"
+      "size": 13367111,
+      "sha256": "f6a89d94d9ba4de8074b2788c78c0130b84eee75c7bdbb538f5490c3cb8355af",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.11/axon-master-v0.2.11-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.10-macos-amd64.zip",
+      "name": "axon-master-v0.2.11-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 13466344,
-      "sha256": "08655558ed716d7039f516473cd77e44621cb94789fb8084bc19f4f79f5b3506",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.10/axon-master-v0.2.10-macos-amd64.zip"
+      "size": 13610214,
+      "sha256": "06245c144f45e9c716e7a8e5fa62fcff2834c677247a6dccdc1017bc8f6eec74",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.11/axon-master-v0.2.11-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.10-macos-arm64.zip",
+      "name": "axon-master-v0.2.11-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 12610683,
-      "sha256": "10f0bdd58c6960f82605f1a2aa01b7793afd23816ba91eafceacf91d3df02c34",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.10/axon-master-v0.2.10-macos-arm64.zip"
+      "size": 12742183,
+      "sha256": "de9f9bc714aa00b517b8e7b6fd45eef56d381902a411cef103bf5c34b5e118c7",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.11/axon-master-v0.2.11-macos-arm64.zip"
     }
   ]
 }
