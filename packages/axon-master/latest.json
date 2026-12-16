@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.15",
-  "publishedAt": "2026-12-16T03:27:12Z",
+  "version": "0.2.16",
+  "publishedAt": "2026-12-16T06:39:56Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.15",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.15"
+    "tag": "axon-master-v0.2.16",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.16"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Reuse matching A records alongside disabled history and follow in-zone CNAME chains without changing external records. Show alias targets and explain DNS conflicts.\n- New custom TCP mappings default to PROXY protocol v2 except for standard SSH, HTTP, HTTPS and built-in targets. Existing raw mappings remain raw. Existing v1 mappings switch to v2 and require compatible receivers.\n- Only trusted X-Forwarded-For chains supply HTTP client addresses. Operators previously using X-Real-IP must verify upstream header handling and reconfigure trusted proxies."
+    "content": "- Align timestamps, levels and wrapped messages in node host and application logs. Use browser local time for timestamps with offsets and preserve node time when the offset is unknown.\n- Show compact HTTP traces in host logs. Hover or search for the original fields to inspect the full message."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.15-linux-amd64.zip",
+      "name": "axon-master-v0.2.16-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 14834889,
-      "sha256": "b0798b98219d7fdcb88ff40bab5e4d9c3341518bd2b2d2556b53c376bc7a187e",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.15/axon-master-v0.2.15-linux-amd64.zip"
+      "size": 14835348,
+      "sha256": "7c876f9fe23c1d6c1fcecec71f409177d7dda21a2a41bf71f6f7cfc36b7d77fd",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.16/axon-master-v0.2.16-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.15-linux-arm64.zip",
+      "name": "axon-master-v0.2.16-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13780333,
-      "sha256": "786adf34590f506a606edffbf7d2e68c96941e6b99c270bd7134341fb0950dbc",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.15/axon-master-v0.2.15-linux-arm64.zip"
+      "size": 13780519,
+      "sha256": "85a4cb2858e64d05b3a2291f5d588ebbc20fe369902943b30a4f5421d24e01a0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.16/axon-master-v0.2.16-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.15-macos-amd64.zip",
+      "name": "axon-master-v0.2.16-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14088963,
-      "sha256": "f1d6a9d13e2b398376bfc7856653c3ee058d57b879f8462de95ce1fc58d1bb00",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.15/axon-master-v0.2.15-macos-amd64.zip"
+      "size": 14091043,
+      "sha256": "41d9d94b2a25955dff7bd9b707faf4a1c929e6b5bd3ef22821f139863a7351d7",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.16/axon-master-v0.2.16-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.15-macos-arm64.zip",
+      "name": "axon-master-v0.2.16-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13188534,
-      "sha256": "9f1780e9ec4f32c7c4244ddd6500118bc34a4c6e5f1ca07fa0a8fd58a0ebe97c",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.15/axon-master-v0.2.15-macos-arm64.zip"
+      "size": 13191559,
+      "sha256": "362184c14e24eb56001e42af89c1287737f0b6d072c37b3642ced8e730bfc0f4",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.16/axon-master-v0.2.16-macos-arm64.zip"
     }
   ]
 }
