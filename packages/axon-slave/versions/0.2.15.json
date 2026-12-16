@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.15",
+  "publishedAt": "2026-12-16T03:27:12Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.15",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.15"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Reuse matching A records alongside disabled history and follow in-zone CNAME chains without changing external records. Show alias targets and explain DNS conflicts.\n- New custom TCP mappings default to PROXY protocol v2 except for standard SSH, HTTP, HTTPS and built-in targets. Existing raw mappings remain raw. Existing v1 mappings switch to v2 and require compatible receivers.\n- Only trusted X-Forwarded-For chains supply HTTP client addresses. Operators previously using X-Real-IP must verify upstream header handling and reconfigure trusted proxies."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.15-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5193154,
+      "sha256": "08cbebf746e42eb89132e33a731945ee7502fd90864f20fb64bc1aea6cb5314c",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.15/axon-slave-v0.2.15-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.15-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4747616,
+      "sha256": "9469af0727ea9fb08ac5457b6e90c9705760a7decfd7246e2771631de8f20d1b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.15/axon-slave-v0.2.15-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.15-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4755284,
+      "sha256": "dba502cddd447adf9abc5e84062545859d517d1f5613941812c7db7d70e03459",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.15/axon-slave-v0.2.15-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.15-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4437462,
+      "sha256": "8772066b529719419e54891f10061ea9f28e6f80f3a9909d882457e696bbef3f",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.15/axon-slave-v0.2.15-macos-arm64.zip"
+    }
+  ]
+}
