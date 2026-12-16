@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.17",
-  "publishedAt": "2026-12-16T09:13:39Z",
+  "version": "0.2.18",
+  "publishedAt": "2026-12-16T10:30:32Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.17",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.17"
+    "tag": "axon-master-v0.2.18",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.18"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Manage home page shortcuts directly from the dashboard. Add, remove or reorder links per account without changing Super Gateway settings.\n- Default shortcuts show the oldest gateway first. The gateway list keeps newly created entries at the top."
+    "content": "- Show last activity for the current account and trusted fnOS users in Settings. Record timestamps at ten-minute intervals.\n- Renew each local session independently for 24 hours on active console requests. Ignore unattended UI polling and prevent late renewals from restoring expired or revoked sessions."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.17-linux-amd64.zip",
+      "name": "axon-master-v0.2.18-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 14848794,
-      "sha256": "6682356faeb0996f15ee6f768535dfb4e1bce310a1d3e5f46468ae15c868f499",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.17/axon-master-v0.2.17-linux-amd64.zip"
+      "size": 14873066,
+      "sha256": "9d0ddbab6e1ab2e4c704ddcb27fd6b97b8ee831ff662aa63b24609b24137f38d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.17-linux-arm64.zip",
+      "name": "axon-master-v0.2.18-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13792234,
-      "sha256": "750a68cbdaff88c494f041943f749318b6fd3a22da4519928f5280de62c1d47f",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.17/axon-master-v0.2.17-linux-arm64.zip"
+      "size": 13815633,
+      "sha256": "c69739957d008c832b52a13f99035bc2a23495dc807423302d7d18b1ded62ae9",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.17-macos-amd64.zip",
+      "name": "axon-master-v0.2.18-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14103139,
-      "sha256": "beed2df41da001222a1ce3d1aecbea81e7fbcd3fdc8a6f1e9e430a12c8f23ea3",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.17/axon-master-v0.2.17-macos-amd64.zip"
+      "size": 14125381,
+      "sha256": "7f1e4a7bd0490c85c350a8f878500efd6b54926789fca94778317707e2d19327",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.17-macos-arm64.zip",
+      "name": "axon-master-v0.2.18-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13201257,
-      "sha256": "d6cf006f286aecaf00437832b7dc06d2a79b43163dcd54421c34e3122ceeefe2",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.17/axon-master-v0.2.17-macos-arm64.zip"
+      "size": 13221506,
+      "sha256": "80ba48a5029ecb8896206a43d34f988d8d520ee64006d2b50a20dfbf19cbd0f3",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-macos-arm64.zip"
     }
   ]
 }

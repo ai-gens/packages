@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.18",
+  "publishedAt": "2026-12-16T10:30:32Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.18",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.18"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Show last activity for the current account and trusted fnOS users in Settings. Record timestamps at ten-minute intervals.\n- Renew each local session independently for 24 hours on active console requests. Ignore unattended UI polling and prevent late renewals from restoring expired or revoked sessions."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.18-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 14873066,
+      "sha256": "9d0ddbab6e1ab2e4c704ddcb27fd6b97b8ee831ff662aa63b24609b24137f38d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.18-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 13815633,
+      "sha256": "c69739957d008c832b52a13f99035bc2a23495dc807423302d7d18b1ded62ae9",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.18-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 14125381,
+      "sha256": "7f1e4a7bd0490c85c350a8f878500efd6b54926789fca94778317707e2d19327",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.18-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 13221506,
+      "sha256": "80ba48a5029ecb8896206a43d34f988d8d520ee64006d2b50a20dfbf19cbd0f3",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.18/axon-master-v0.2.18-macos-arm64.zip"
+    }
+  ]
+}
