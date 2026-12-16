@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.16",
-  "publishedAt": "2026-12-16T06:39:56Z",
+  "version": "0.2.17",
+  "publishedAt": "2026-12-16T09:13:39Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.16",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.16"
+    "tag": "axon-slave-v0.2.17",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.17"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Align timestamps, levels and wrapped messages in node host and application logs. Use browser local time for timestamps with offsets and preserve node time when the offset is unknown.\n- Show compact HTTP traces in host logs. Hover or search for the original fields to inspect the full message."
+    "content": "- Manage home page shortcuts directly from the dashboard. Add, remove or reorder links per account without changing Super Gateway settings.\n- Default shortcuts show the oldest gateway first. The gateway list keeps newly created entries at the top."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.16-linux-amd64.zip",
+      "name": "axon-slave-v0.2.17-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5192736,
-      "sha256": "10375d46de8673a303c17f81beed7e7421a870a3da22d7807090a8dc08e409ad",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-linux-amd64.zip"
+      "size": 5192786,
+      "sha256": "55487a55e950549c4aaebe55a610ad2d93439a340c713439213447b3f1c3065a",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.16-linux-arm64.zip",
+      "name": "axon-slave-v0.2.17-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4746477,
-      "sha256": "022add8b75b3fa23a2aa72e7ec8cc87d1d846357c1ecf3e09ddca91e173ae58e",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-linux-arm64.zip"
+      "size": 4746904,
+      "sha256": "741948efe2f52e137991bc34a293b4b746327104157448294a978020189cebac",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.16-macos-amd64.zip",
+      "name": "axon-slave-v0.2.17-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4755948,
-      "sha256": "a89a950821f649c37ef6d5ee5f7015c0005f6a1b128801ffb448a00946522e61",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-macos-amd64.zip"
+      "size": 4756761,
+      "sha256": "248003019f750033666a1712e49b3e25f047e1251763ce09ab58af3106abebf9",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.16-macos-arm64.zip",
+      "name": "axon-slave-v0.2.17-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4438066,
-      "sha256": "62c24865ec48d8da0b5b81e4f5d8cd5e66ca9de26956d6bd0f294b17e7dde017",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-macos-arm64.zip"
+      "size": 4439242,
+      "sha256": "f43e1ac71f1d6925a6e95f3ba1b43d2782a006f2c1f555a6c7292c8f08c70b97",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-macos-arm64.zip"
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.17",
+  "publishedAt": "2026-12-16T09:13:39Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.17",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.17"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Manage home page shortcuts directly from the dashboard. Add, remove or reorder links per account without changing Super Gateway settings.\n- Default shortcuts show the oldest gateway first. The gateway list keeps newly created entries at the top."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.17-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5192786,
+      "sha256": "55487a55e950549c4aaebe55a610ad2d93439a340c713439213447b3f1c3065a",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.17-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4746904,
+      "sha256": "741948efe2f52e137991bc34a293b4b746327104157448294a978020189cebac",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.17-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4756761,
+      "sha256": "248003019f750033666a1712e49b3e25f047e1251763ce09ab58af3106abebf9",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.17-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4439242,
+      "sha256": "f43e1ac71f1d6925a6e95f3ba1b43d2782a006f2c1f555a6c7292c8f08c70b97",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.17/axon-slave-v0.2.17-macos-arm64.zip"
+    }
+  ]
+}
