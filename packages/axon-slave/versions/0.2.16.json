@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.16",
+  "publishedAt": "2026-12-16T06:39:56Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.16",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.16"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Align timestamps, levels and wrapped messages in node host and application logs. Use browser local time for timestamps with offsets and preserve node time when the offset is unknown.\n- Show compact HTTP traces in host logs. Hover or search for the original fields to inspect the full message."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.16-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5192736,
+      "sha256": "10375d46de8673a303c17f81beed7e7421a870a3da22d7807090a8dc08e409ad",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.16-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4746477,
+      "sha256": "022add8b75b3fa23a2aa72e7ec8cc87d1d846357c1ecf3e09ddca91e173ae58e",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.16-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4755948,
+      "sha256": "a89a950821f649c37ef6d5ee5f7015c0005f6a1b128801ffb448a00946522e61",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.16-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4438066,
+      "sha256": "62c24865ec48d8da0b5b81e4f5d8cd5e66ca9de26956d6bd0f294b17e7dde017",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.16/axon-slave-v0.2.16-macos-arm64.zip"
+    }
+  ]
+}
