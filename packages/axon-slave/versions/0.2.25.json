@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.25",
+  "publishedAt": "2026-12-17T08:19:35Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.25",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.25"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Reduce TLS retries for common client key shares. Preconnect single-use direct UoT streams and overlap each fresh authorization with the encrypted first bytes.\n- Share adaptive bulk pacing across connections to a peer. Add optional link ceilings and live directional rates, sampled retransmissions and estimated queue delay to mesh topology."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.25-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 8614924,
+      "sha256": "554426d3e5bf4c483e31e3cc991d88e4343ae838e114787bac4bbae2abe22bc4",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.25/axon-slave-v0.2.25-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.25-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 7955353,
+      "sha256": "af4a3cbf695150141924541b93918fe829a4b57636ae61d626354629905555d2",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.25/axon-slave-v0.2.25-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.25-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 8072918,
+      "sha256": "e1b47c353ea5bb829622d62d3870563a2298ceb03a8826131bd614e274a4d5f0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.25/axon-slave-v0.2.25-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.25-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 7541942,
+      "sha256": "70f50264b7a9153fe17f0879cf16d1be70a0c4307aab2227d71f8df23e76fcaf",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.25/axon-slave-v0.2.25-macos-arm64.zip"
+    }
+  ]
+}

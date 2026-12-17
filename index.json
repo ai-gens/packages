@@ -9,7 +9,7 @@
     },
     {
       "id": "axon-slave",
-      "version": "0.2.24",
+      "version": "0.2.25",
       "latest": "packages/axon-slave/latest.json"
     },
     {
