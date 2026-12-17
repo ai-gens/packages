@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.23",
-  "publishedAt": "2026-12-17T06:45:32Z",
+  "version": "0.2.24",
+  "publishedAt": "2026-12-17T07:07:49Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.23",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.23"
+    "tag": "axon-master-v0.2.24",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.24"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Preheat up to two short-lived encrypted connections per active direct UoT gateway peer. Keep per-request authorization and single-use commit.\n- Apply Linux TCP backlog and retransmission feedback to sustained gateway transfers. Reserve UoT queue capacity for control and interactive traffic.\n- Include aggregate Master gateway diagnostics in the authenticated topology response. No additional listener, database or polling service is required."
+    "content": "- Preheat encrypted direct UoT connections when TCP mappings start. Share a bounded authorization channel across listeners targeting the same relay.\n- Keep each transfer on its own stream and preserve per-request permissions, admission limits, visitor attribution and commit semantics."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.23-linux-amd64.zip",
+      "name": "axon-master-v0.2.24-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 15045002,
-      "sha256": "2d39f9f10253c72a2bd3fa0ab8eebdaddae9a9996fd924b09e27311f1b22ceff",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.23/axon-master-v0.2.23-linux-amd64.zip"
+      "size": 15076807,
+      "sha256": "d07d5c204c33acd84b61224c99a4b38b25c5a0f544f5182ba9df6dcbfaf933a0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.23-linux-arm64.zip",
+      "name": "axon-master-v0.2.24-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13975023,
-      "sha256": "4ab0194c26f43da013a159e5fd0496cde3e756b89e4ac9556c30751ca8055422",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.23/axon-master-v0.2.23-linux-arm64.zip"
+      "size": 14003542,
+      "sha256": "2f0b76f080aabdd5a13513bfefd889c6d12fccfb134e1d73dc8aca5f2c7d6be5",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.23-macos-amd64.zip",
+      "name": "axon-master-v0.2.24-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14288557,
-      "sha256": "d5f46bf47cdbf4998e42397e51bb6f5f1287df04aaee96366519edc5115f519a",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.23/axon-master-v0.2.23-macos-amd64.zip"
+      "size": 14324774,
+      "sha256": "7473222b92189ecb9627fecdbc9ec891756694897b0b1aa6245989259544f4f2",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.23-macos-arm64.zip",
+      "name": "axon-master-v0.2.24-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13379919,
-      "sha256": "e575133ef7276f09f4abc00c0b49dc94be69b6978875a0c022e452eefdc55c0e",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.23/axon-master-v0.2.23-macos-arm64.zip"
+      "size": 13410510,
+      "sha256": "0f7ea18e7525e2a8f3986550b675fec08f422590adc17ffc6aaffc397888636b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-macos-arm64.zip"
     }
   ]
 }
