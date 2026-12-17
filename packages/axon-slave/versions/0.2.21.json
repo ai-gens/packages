@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.21",
+  "publishedAt": "2026-12-17T03:34:34Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.21",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.21"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Fix a shell syntax error that stopped new node enrollment before creating the Slave data directory.\n- Check the complete bootstrap script with the enrollment lock and staged configuration on systemd and OpenWrt procd."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.21-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 5191864,
+      "sha256": "383168cd7d7e5352c56a336b3adba6ca98e80b9b02509daabf5f5ee5fc3f8ee0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.21/axon-slave-v0.2.21-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.21-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 4746206,
+      "sha256": "0fee5a5de1f05a2c7f3d2624202711c5fb009e0264e1f8da9b4fb8939ab86a3c",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.21/axon-slave-v0.2.21-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.21-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 4757224,
+      "sha256": "2b864e05412c970d9152230e6e6aad57ea57331cbbfe704416e319cccd08200b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.21/axon-slave-v0.2.21-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.21-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 4438735,
+      "sha256": "057d377794e765ed6bba1f2484e6cdd093e5cde2e0eba8385ed0984793a6264c",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.21/axon-slave-v0.2.21-macos-arm64.zip"
+    }
+  ]
+}
