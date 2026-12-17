@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.19",
-  "publishedAt": "2026-12-17T02:52:40Z",
+  "version": "0.2.20",
+  "publishedAt": "2026-12-17T03:06:57Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.19",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.19"
+    "tag": "axon-slave-v0.2.20",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.20"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Run SSH enrollment, rollback and removal through /bin/sh on Linux and OpenWrt. Report incomplete probes separately from missing firewall tools, including when the SSH login shell is zsh.\n- Store new OpenWrt node data in /etc/axon-slave to survive reboots. Existing installations keep their current location.\n- Check current security group chains and alternate iptables commands during removal. Preserve recovery material when the data directory is ambiguous."
+    "content": "- Check the SSH host when the operator clicks Next. Confirm the address and SHA256 fingerprint before sending credentials.\n- Offer an applied security group, a new draft, or deferred configuration after successful enrollment. Show the SSH port when warning about unmatched inbound traffic.\n- Include the Linux and OpenWrt installer fixes from v0.2.19."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.19-linux-amd64.zip",
+      "name": "axon-slave-v0.2.20-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 5193413,
-      "sha256": "f57ff64df1e8a38a1728b7b67a7658a923309bc336fdc25ee8dfb690260c03c8",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.19/axon-slave-v0.2.19-linux-amd64.zip"
+      "size": 5191467,
+      "sha256": "86dd52f1a14b8dca216c1a47202ed536d13007cd8b716ea002df453b9d4541b4",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.20/axon-slave-v0.2.20-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.19-linux-arm64.zip",
+      "name": "axon-slave-v0.2.20-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 4747162,
-      "sha256": "2ce232b24c6b3ae8760d6c390c448014a0cdff242690682023e485541c52d380",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.19/axon-slave-v0.2.19-linux-arm64.zip"
+      "size": 4745823,
+      "sha256": "bb5b9957d765d294056a3f8d4232688554f4bbd696e98ea4e85cbd44f4b92c63",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.20/axon-slave-v0.2.20-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.19-macos-amd64.zip",
+      "name": "axon-slave-v0.2.20-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 4757697,
-      "sha256": "224734a6a2802532ed08423d5a82a4911edee7e68df589c68689b4ce96db45f4",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.19/axon-slave-v0.2.19-macos-amd64.zip"
+      "size": 4757061,
+      "sha256": "c5a178e6ca9e61e5393b25394bbb2007bf95bf068cebbd17dd519085b7f77276",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.20/axon-slave-v0.2.20-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.19-macos-arm64.zip",
+      "name": "axon-slave-v0.2.20-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 4438605,
-      "sha256": "20315472472b0bfa530b51ee23122d64c3aec3c379a89e53aa97a7f06badc15d",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.19/axon-slave-v0.2.19-macos-arm64.zip"
+      "size": 4438725,
+      "sha256": "670a945b28573fe1f6dde38f374fef7f073442581a6fa60d7ebf3e17c8ea5906",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.20/axon-slave-v0.2.20-macos-arm64.zip"
     }
   ]
 }
