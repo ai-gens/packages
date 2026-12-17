@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.21",
-  "publishedAt": "2026-12-17T03:34:34Z",
+  "version": "0.2.22",
+  "publishedAt": "2026-12-17T04:59:50Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.21",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.21"
+    "tag": "axon-master-v0.2.22",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.22"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Fix a shell syntax error that stopped new node enrollment before creating the Slave data directory.\n- Check the complete bootstrap script with the enrollment lock and staged configuration on systemd and OpenWrt procd."
+    "content": "- Separate public reachability from transit permission. New enrollment no longer publishes the Master console. Review existing mappings separately.\n- Connect Master to each public node, add gateway-specific adjacencies and prefer healthy direct routes. Show authenticated link quality in the topology.\n- Add one-time HTTPS enrollment for private Linux and OpenWrt nodes. Native UDP can try observed endpoints and LAN hints with relay fallback.\n- Opt specific HTTPS hostnames into edge termination. Use a trusted public node, map external ports separately and keep HTTP-01 validation on Master or use DNS-01.\n- Upgrade Master, Slaves and their embedded Cores together through System Update. Edge listeners close after 90 seconds without renewal."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.21-linux-amd64.zip",
+      "name": "axon-master-v0.2.22-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 14862812,
-      "sha256": "44c094c4cacd5676474444d1a3a907098af851ac145819ba5b4eea77dcccaf53",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.21/axon-master-v0.2.21-linux-amd64.zip"
+      "size": 14994699,
+      "sha256": "fd7a580f812d549b89cecd1324384a309cb6ddf26d917a2d5927c624ea5e7b82",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.22/axon-master-v0.2.22-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.21-linux-arm64.zip",
+      "name": "axon-master-v0.2.22-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13803535,
-      "sha256": "308972d5f91e0e85ad76d2c5744f6dc4f954fb607b142fc160dddcfe8e7c5957",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.21/axon-master-v0.2.21-linux-arm64.zip"
+      "size": 13925175,
+      "sha256": "a2905edecacc1c85191c62c5d6e15a64209d6ac0d3750526a2e0019e84eec0b0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.22/axon-master-v0.2.22-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.21-macos-amd64.zip",
+      "name": "axon-master-v0.2.22-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14115373,
-      "sha256": "7943085f1752a4865824a2cf5b01a460bee37a85c10e01324e2f6978d1d3efbd",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.21/axon-master-v0.2.21-macos-amd64.zip"
+      "size": 14243725,
+      "sha256": "98a565c6721f14524be04008f9b6ba574e85cf0c7d864c91a414801f2d704228",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.22/axon-master-v0.2.22-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.21-macos-arm64.zip",
+      "name": "axon-master-v0.2.22-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13213190,
-      "sha256": "0a00b5b870e1b67b076dbea5517e8d74d259e6f997d803f18477420d9c5f1f1b",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.21/axon-master-v0.2.21-macos-arm64.zip"
+      "size": 13334018,
+      "sha256": "c57017f3fbde6ab694628b5fdcc83da9193ecc47e0fe0e47586e68bd76c78e42",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.22/axon-master-v0.2.22-macos-arm64.zip"
     }
   ]
 }
