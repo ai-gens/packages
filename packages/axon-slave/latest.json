@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-slave",
-  "version": "0.2.22",
-  "publishedAt": "2026-12-17T04:59:50Z",
+  "version": "0.2.23",
+  "publishedAt": "2026-12-17T06:45:32Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-slave-v0.2.22",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.22"
+    "tag": "axon-slave-v0.2.23",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.23"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Separate public reachability from transit permission. New enrollment no longer publishes the Master console. Review existing mappings separately.\n- Connect Master to each public node, add gateway-specific adjacencies and prefer healthy direct routes. Show authenticated link quality in the topology.\n- Add one-time HTTPS enrollment for private Linux and OpenWrt nodes. Native UDP can try observed endpoints and LAN hints with relay fallback.\n- Opt specific HTTPS hostnames into edge termination. Use a trusted public node, map external ports separately and keep HTTP-01 validation on Master or use DNS-01.\n- Upgrade Master, Slaves and their embedded Cores together through System Update. Edge listeners close after 90 seconds without renewal."
+    "content": "- Preheat up to two short-lived encrypted connections per active direct UoT gateway peer. Keep per-request authorization and single-use commit.\n- Apply Linux TCP backlog and retransmission feedback to sustained gateway transfers. Reserve UoT queue capacity for control and interactive traffic.\n- Include aggregate Master gateway diagnostics in the authenticated topology response. No additional listener, database or polling service is required."
   },
   "assets": [
     {
-      "name": "axon-slave-v0.2.22-linux-amd64.zip",
+      "name": "axon-slave-v0.2.23-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 8476281,
-      "sha256": "91222fd53a148b440129289206e05ea8491d0dff6d4cdc726ba2da4ab0573965",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.22/axon-slave-v0.2.22-linux-amd64.zip"
+      "size": 8522446,
+      "sha256": "1fcb86b4fee2db40ef52d08789593a2e610ae6595028808aaa33a70ccc03c8f1",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.23/axon-slave-v0.2.23-linux-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.22-linux-arm64.zip",
+      "name": "axon-slave-v0.2.23-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 7823127,
-      "sha256": "bce523b8ebf3f5f1ba20322fb25641c29ede377d2c3508807e5d6143ff307998",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.22/axon-slave-v0.2.22-linux-arm64.zip"
+      "size": 7869565,
+      "sha256": "7729eb3afa21cbc24d2ed5c280e2ce4be174a76ea195729c9fd80acf8ff294f0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.23/axon-slave-v0.2.23-linux-arm64.zip"
     },
     {
-      "name": "axon-slave-v0.2.22-macos-amd64.zip",
+      "name": "axon-slave-v0.2.23-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 7935076,
-      "sha256": "2d84847dd7b53d663f412e287e22d693e03f0079f65578cbd139283783f89c35",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.22/axon-slave-v0.2.22-macos-amd64.zip"
+      "size": 7980282,
+      "sha256": "1c248f056dc520929c76c2f06879ed23582942de7b0e8b28ab49dd26c4e9ea1b",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.23/axon-slave-v0.2.23-macos-amd64.zip"
     },
     {
-      "name": "axon-slave-v0.2.22-macos-arm64.zip",
+      "name": "axon-slave-v0.2.23-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 7418477,
-      "sha256": "c83a2d8a6ab746a4a8bff067c8a3dc9bfce8d6676ee4c488b25c939077ecb40b",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.22/axon-slave-v0.2.22-macos-arm64.zip"
+      "size": 7458683,
+      "sha256": "54490e7537c5ca49ba7056c3ff0a98ac646d560b8f15ac0e73380126d79b0bd9",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.23/axon-slave-v0.2.23-macos-arm64.zip"
     }
   ]
 }
