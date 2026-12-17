@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.24",
-  "publishedAt": "2026-12-17T07:07:49Z",
+  "version": "0.2.25",
+  "publishedAt": "2026-12-17T08:19:35Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.24",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.24"
+    "tag": "axon-master-v0.2.25",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.25"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Preheat encrypted direct UoT connections when TCP mappings start. Share a bounded authorization channel across listeners targeting the same relay.\n- Keep each transfer on its own stream and preserve per-request permissions, admission limits, visitor attribution and commit semantics."
+    "content": "- Reduce TLS retries for common client key shares. Preconnect single-use direct UoT streams and overlap each fresh authorization with the encrypted first bytes.\n- Share adaptive bulk pacing across connections to a peer. Add optional link ceilings and live directional rates, sampled retransmissions and estimated queue delay to mesh topology."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.24-linux-amd64.zip",
+      "name": "axon-master-v0.2.25-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 15076807,
-      "sha256": "d07d5c204c33acd84b61224c99a4b38b25c5a0f544f5182ba9df6dcbfaf933a0",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-linux-amd64.zip"
+      "size": 15126382,
+      "sha256": "6a39ea4f7ce17b5b574b6581c831c5af8d3d4424db0cf994334907321303ae30",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.24-linux-arm64.zip",
+      "name": "axon-master-v0.2.25-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 14003542,
-      "sha256": "2f0b76f080aabdd5a13513bfefd889c6d12fccfb134e1d73dc8aca5f2c7d6be5",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-linux-arm64.zip"
+      "size": 14042545,
+      "sha256": "d5f466e9dd067c3b4a9f0bd88e0491ef060107e0d48e48f9b5ba5f55fbc3be28",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.24-macos-amd64.zip",
+      "name": "axon-master-v0.2.25-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14324774,
-      "sha256": "7473222b92189ecb9627fecdbc9ec891756694897b0b1aa6245989259544f4f2",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-macos-amd64.zip"
+      "size": 14373412,
+      "sha256": "1340a2b9af3055c731318f0e9c9bdd45ffd76c88dace8666aa9966d76bd17cba",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.24-macos-arm64.zip",
+      "name": "axon-master-v0.2.25-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13410510,
-      "sha256": "0f7ea18e7525e2a8f3986550b675fec08f422590adc17ffc6aaffc397888636b",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.24/axon-master-v0.2.24-macos-arm64.zip"
+      "size": 13448210,
+      "sha256": "931a374ca3ce20d679fa246589572c6e9fab172caa719fdddc6ee2148eccf5e8",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-macos-arm64.zip"
     }
   ]
 }
