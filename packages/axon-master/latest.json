@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.19",
-  "publishedAt": "2026-12-17T02:52:40Z",
+  "version": "0.2.20",
+  "publishedAt": "2026-12-17T03:06:57Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.19",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.19"
+    "tag": "axon-master-v0.2.20",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.20"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Run SSH enrollment, rollback and removal through /bin/sh on Linux and OpenWrt. Report incomplete probes separately from missing firewall tools, including when the SSH login shell is zsh.\n- Store new OpenWrt node data in /etc/axon-slave to survive reboots. Existing installations keep their current location.\n- Check current security group chains and alternate iptables commands during removal. Preserve recovery material when the data directory is ambiguous."
+    "content": "- Check the SSH host when the operator clicks Next. Confirm the address and SHA256 fingerprint before sending credentials.\n- Offer an applied security group, a new draft, or deferred configuration after successful enrollment. Show the SSH port when warning about unmatched inbound traffic.\n- Include the Linux and OpenWrt installer fixes from v0.2.19."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.19-linux-amd64.zip",
+      "name": "axon-master-v0.2.20-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 14861218,
-      "sha256": "f1f20419e961fee45157c1fc401069dc5bb133e5e5019873ab943caead708ab2",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.19/axon-master-v0.2.19-linux-amd64.zip"
+      "size": 14864974,
+      "sha256": "260dce1792f71642537d19e89190beb35e2f900d76b977869c859ebe2bd3effa",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.20/axon-master-v0.2.20-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.19-linux-arm64.zip",
+      "name": "axon-master-v0.2.20-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 13805092,
-      "sha256": "7e29dfd23116cebc7d38ddf20ef221a70449961ca71a18e778c386bc15edcb07",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.19/axon-master-v0.2.19-linux-arm64.zip"
+      "size": 13805455,
+      "sha256": "e5d0d4661a1a7701fa582b9e42c2b968c1cda570bae51472ab5c045c14047214",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.20/axon-master-v0.2.20-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.19-macos-amd64.zip",
+      "name": "axon-master-v0.2.20-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14112642,
-      "sha256": "c7e4fa301fd811c587f00cda5a0155d9c4d72c75277e888ec053f27e0ea6887f",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.19/axon-master-v0.2.19-macos-amd64.zip"
+      "size": 14112575,
+      "sha256": "97a0af61689f15d2173e110b90c41026ca9514a6ec45547b594a5ad74e80b243",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.20/axon-master-v0.2.20-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.19-macos-arm64.zip",
+      "name": "axon-master-v0.2.20-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13213059,
-      "sha256": "ecf808fb174ed491d5778c3560e8b2f20d88cb7570afe021300999c70f8f967e",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.19/axon-master-v0.2.19-macos-arm64.zip"
+      "size": 13213194,
+      "sha256": "45dbbf2830f293e8c4b856c8253d3881110a94f91667ca8c9ddd0460aa7df6e0",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.20/axon-master-v0.2.20-macos-arm64.zip"
     }
   ]
 }
