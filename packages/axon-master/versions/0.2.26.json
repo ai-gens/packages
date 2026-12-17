@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-master",
+  "version": "0.2.26",
+  "publishedAt": "2026-12-17T08:38:31Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-master-v0.2.26",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.26"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Bound gateway rate reductions during TCP recovery and ramp back up on clear paths. Prevent a short ACK stall from throttling subsequent downloads."
+  },
+  "assets": [
+    {
+      "name": "axon-master-v0.2.26-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 15125639,
+      "sha256": "0f9f0772ab96ecba7bf88ce3f45052817ccc4d10cd3c4aeeb6f6e508fb733f1d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-linux-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.26-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 14040941,
+      "sha256": "b733fbaf4cb33911c6e61f9698ed8b5a1f4b4edab51e571af8b59dca12e3a4a7",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-linux-arm64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.26-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 14375568,
+      "sha256": "4b725bf5fd01888c3106940e23ccfc5b14f7779cba9db04b074adc346763c3de",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-macos-amd64.zip"
+    },
+    {
+      "name": "axon-master-v0.2.26-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 13447984,
+      "sha256": "f1f079e2502e98a047e0aa2443e8a9aa93e4cf312c7b06580ba981dbebe84727",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-macos-arm64.zip"
+    }
+  ]
+}

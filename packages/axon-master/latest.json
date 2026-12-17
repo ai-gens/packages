@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
   "package": "axon-master",
-  "version": "0.2.25",
-  "publishedAt": "2026-12-17T08:19:35Z",
+  "version": "0.2.26",
+  "publishedAt": "2026-12-17T08:38:31Z",
   "prerelease": false,
   "release": {
-    "tag": "axon-master-v0.2.25",
-    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.25"
+    "tag": "axon-master-v0.2.26",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-master-v0.2.26"
   },
   "changelog": {
     "format": "markdown",
-    "content": "- Reduce TLS retries for common client key shares. Preconnect single-use direct UoT streams and overlap each fresh authorization with the encrypted first bytes.\n- Share adaptive bulk pacing across connections to a peer. Add optional link ceilings and live directional rates, sampled retransmissions and estimated queue delay to mesh topology."
+    "content": "- Bound gateway rate reductions during TCP recovery and ramp back up on clear paths. Prevent a short ACK stall from throttling subsequent downloads."
   },
   "assets": [
     {
-      "name": "axon-master-v0.2.25-linux-amd64.zip",
+      "name": "axon-master-v0.2.26-linux-amd64.zip",
       "os": "linux",
       "arch": "amd64",
       "target": "x86_64-unknown-linux-musl",
-      "size": 15126382,
-      "sha256": "6a39ea4f7ce17b5b574b6581c831c5af8d3d4424db0cf994334907321303ae30",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-linux-amd64.zip"
+      "size": 15125639,
+      "sha256": "0f9f0772ab96ecba7bf88ce3f45052817ccc4d10cd3c4aeeb6f6e508fb733f1d",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-linux-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.25-linux-arm64.zip",
+      "name": "axon-master-v0.2.26-linux-arm64.zip",
       "os": "linux",
       "arch": "arm64",
       "target": "aarch64-unknown-linux-musl",
-      "size": 14042545,
-      "sha256": "d5f466e9dd067c3b4a9f0bd88e0491ef060107e0d48e48f9b5ba5f55fbc3be28",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-linux-arm64.zip"
+      "size": 14040941,
+      "sha256": "b733fbaf4cb33911c6e61f9698ed8b5a1f4b4edab51e571af8b59dca12e3a4a7",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-linux-arm64.zip"
     },
     {
-      "name": "axon-master-v0.2.25-macos-amd64.zip",
+      "name": "axon-master-v0.2.26-macos-amd64.zip",
       "os": "macos",
       "arch": "amd64",
       "target": "x86_64-apple-darwin",
-      "size": 14373412,
-      "sha256": "1340a2b9af3055c731318f0e9c9bdd45ffd76c88dace8666aa9966d76bd17cba",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-macos-amd64.zip"
+      "size": 14375568,
+      "sha256": "4b725bf5fd01888c3106940e23ccfc5b14f7779cba9db04b074adc346763c3de",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-macos-amd64.zip"
     },
     {
-      "name": "axon-master-v0.2.25-macos-arm64.zip",
+      "name": "axon-master-v0.2.26-macos-arm64.zip",
       "os": "macos",
       "arch": "arm64",
       "target": "aarch64-apple-darwin",
-      "size": 13448210,
-      "sha256": "931a374ca3ce20d679fa246589572c6e9fab172caa719fdddc6ee2148eccf5e8",
-      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.25/axon-master-v0.2.25-macos-arm64.zip"
+      "size": 13447984,
+      "sha256": "f1f079e2502e98a047e0aa2443e8a9aa93e4cf312c7b06580ba981dbebe84727",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-master-v0.2.26/axon-master-v0.2.26-macos-arm64.zip"
     }
   ]
 }
