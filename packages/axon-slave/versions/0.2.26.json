@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "package": "axon-slave",
+  "version": "0.2.26",
+  "publishedAt": "2026-12-17T08:38:31Z",
+  "prerelease": false,
+  "release": {
+    "tag": "axon-slave-v0.2.26",
+    "url": "https://github.com/ai-gens/packages/releases/tag/axon-slave-v0.2.26"
+  },
+  "changelog": {
+    "format": "markdown",
+    "content": "- Bound gateway rate reductions during TCP recovery and ramp back up on clear paths. Prevent a short ACK stall from throttling subsequent downloads."
+  },
+  "assets": [
+    {
+      "name": "axon-slave-v0.2.26-linux-amd64.zip",
+      "os": "linux",
+      "arch": "amd64",
+      "target": "x86_64-unknown-linux-musl",
+      "size": 8615916,
+      "sha256": "ea404ef04b3cc6b60ceda996e52e4940bd00593143c2773e57107b35f4ae0c64",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.26/axon-slave-v0.2.26-linux-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.26-linux-arm64.zip",
+      "os": "linux",
+      "arch": "arm64",
+      "target": "aarch64-unknown-linux-musl",
+      "size": 7955148,
+      "sha256": "1096a9f71f4959786b0ef9a0586cc15bd4f4a16970f46f22b91a6ad70bcdb919",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.26/axon-slave-v0.2.26-linux-arm64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.26-macos-amd64.zip",
+      "os": "macos",
+      "arch": "amd64",
+      "target": "x86_64-apple-darwin",
+      "size": 8072627,
+      "sha256": "dadecd69615fcc6aff40587ad47eccce1b3d990fe098f29ee283f06b8f71e355",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.26/axon-slave-v0.2.26-macos-amd64.zip"
+    },
+    {
+      "name": "axon-slave-v0.2.26-macos-arm64.zip",
+      "os": "macos",
+      "arch": "arm64",
+      "target": "aarch64-apple-darwin",
+      "size": 7537999,
+      "sha256": "719d66fdcc902c7626382bb75fe761972cffdddef8e8c3ce0d85a4898a1f84f1",
+      "downloadUrl": "https://github.com/ai-gens/packages/releases/download/axon-slave-v0.2.26/axon-slave-v0.2.26-macos-arm64.zip"
+    }
+  ]
+}
